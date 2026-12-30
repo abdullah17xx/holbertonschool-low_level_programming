@@ -10,3 +10,4 @@ This directory contains C programs about variables, if/else statements and while
 | `1-last_digit.c` | Prints the last digit of a random number and whether it is greater than 5, 0, or less than 6 and not 0. |
 | `2-print_alphabet.c` | Prints the alphabet in lowercase, followed by a new line (uses `putchar` and a `while` loop). |
 | `3-print_alphabets.c` | Prints the alphabet in lowercase, then in uppercase, followed by a new line (uses `putchar`). |
+| `4-print_alphabt.c` | Prints the alphabet in lowercase except `q` and `e`, followed by a new line (uses `putchar`). |
